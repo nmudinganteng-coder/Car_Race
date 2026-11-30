@@ -57,7 +57,7 @@ void DrawMemuat() {
 
     CenterText(10, "MEMUAT...", 1);
 
-    CenterText(13, "Mempersiapkan perjalananmu...", 5);
+    CenterText(13, "Tunggu bentar yak, nafas dulu...", 5);
 
     int progress = memuatTimer / 3;
 
